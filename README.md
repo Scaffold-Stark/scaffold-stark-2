@@ -155,10 +155,10 @@ Now you are ready!!!
 
 ## Compatible versions
 
-- Starknet-devnet - v0.9.1
-- Scarb - v2.20.0
-- Snforge - v0.62.1
-- Cairo - v2.20.0
+- Starknet-devnet - v0.12.0
+- Scarb - v2.22.0
+- Snforge - v0.65.0
+- Cairo - v2.22.0
 - Rpc - v0.10.x
 
 ## Quickstart 1: Deploying a Smart Contract to Starknet-Devnet
